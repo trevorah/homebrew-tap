@@ -1,8 +1,8 @@
 class Pupdate < Formula
   desc "Update cores and firmware for the Analogue Pocket"
   homepage "https://github.com/mattpannella/pupdate"
-  url "https://github.com/mattpannella/pupdate/releases/download/5.8.0/pupdate_mac.zip"
-  sha256 "5b5e404311d456765905069e1af0b4bbfabb75e8eb67ee3621b1c3d69ae96a12"
+  url "https://github.com/mattpannella/pupdate/releases/download/5.10.1/pupdate_mac.zip"
+  sha256 "44334ceeda9b02494d6b7a651b587350634e0ce2b2e9f3176a9331c7eb78c54c"
   license "MIT"
 
   depends_on :macos
